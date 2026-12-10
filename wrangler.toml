@@ -1,0 +1,20 @@
+name = "cash-lifeline"
+main = "src/worker.js"
+compatibility_date = "2024-11-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[vars]
+APP_ENV = "development"
+SAP_MODE = "simulated"
+SAP_COMPANY_CODE = "KAV1"
+SAP_PLANT = "1000"
+RBI_BANK_RATE = "5.75"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cash_lifeline_db"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"

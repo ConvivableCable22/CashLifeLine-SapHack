@@ -1,0 +1,16 @@
+{
+  "name": "cash-lifeline",
+  "version": "1.0.0",
+  "description": "Cash Lifeline — SAP-Integrated Multi-Agent Supplier Payment Prioritisation & Production Protection System",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:migrate:local": "wrangler d1 migrations apply cash_lifeline_db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply cash_lifeline_db --remote",
+    "test": "node tests/run-tests.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^3.99.0"
+  }
+}
