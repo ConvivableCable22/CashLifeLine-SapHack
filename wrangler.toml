@@ -1,4 +1,4 @@
-name = "cash-lifeline"
+name = "cashlifeline"
 main = "src/worker.js"
 compatibility_date = "2024-11-01"
 
@@ -16,5 +16,5 @@ RBI_BANK_RATE = "5.75"
 [[d1_databases]]
 binding = "DB"
 database_name = "cash_lifeline_db"
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "b4386505-bd5e-4ba6-a30e-25bdef6a3131"
 migrations_dir = "migrations"
